@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/navigation_home">
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="uk.ac.aston.cs3mdd.cinemap.ui.home.HomeFragment"
+        android:label="@string/title_home"
+        tools:layout="@layout/fragment_home">
+
+        <!-- Action from Home to MovieDetails -->
+        <action
+            android:id="@+id/action_home_to_movieDetailsFragment"
+            app:destination="@id/movieDetailsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_watchlist"
+        android:name="uk.ac.aston.cs3mdd.cinemap.ui.watchlist.WatchlistFragment"
+        android:label="@string/title_dashboard"
+        tools:layout="@layout/fragment_watchlist">
+
+        <!-- Action from Watchlist to MovieDetails -->
+        <action
+            android:id="@+id/action_watchlist_to_movieDetailsFragment"
+            app:destination="@id/movieDetailsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/movieDetailsFragment"
+        android:name="uk.ac.aston.cs3mdd.cinemap.ui.home.MovieDetailsFragment"
+        android:label="Movie Details"
+        tools:layout="@layout/movie_details_fragment" />
+
+    <fragment
+        android:id="@+id/navigation_map"
+        android:name="uk.ac.aston.cs3mdd.cinemap.ui.map.MapFragment"
+        android:label="@string/title_notifications"
+        tools:layout="@layout/fragment_map" />
+</navigation>

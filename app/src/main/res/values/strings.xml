@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">CineMap</string>
+    <string name="title_home">Home</string>
+    <string name="title_dashboard">WatchList</string>
+    <string name="title_notifications">Map</string>
+    <string name="movie_poster">movie poster</string>
+</resources>
